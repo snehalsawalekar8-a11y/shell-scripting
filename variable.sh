@@ -1,0 +1,2 @@
+name=snehal
+location=pune
